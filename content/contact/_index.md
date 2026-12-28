@@ -6,13 +6,13 @@ heading: "Let's talk."
 lede: "I'm always happy to connect about interesting product, infrastructure, data, and AI problems, or talk shop with teams building hard things."
 cards:
   - label: "Email"
-    value: "hello@connordenman.com"
+    value: "connor.denman@gmail.com"
     note: "I read everything."
-    href: "mailto:hello@connordenman.com"
+    href: "mailto:connor.denman@gmail.com"
   - label: "Book a call"
     value: "30-minute intro chat"
     note: "Send a note and we'll find a time."
-    href: "mailto:hello@connordenman.com?subject=Intro%20call"
+    href: "mailto:connor.denman@gmail.com?subject=Intro%20call"
 care:
   heading: "What I care about"
   items:
