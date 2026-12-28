@@ -7,7 +7,7 @@ enableRobotsTXT = true
 
 [params]
   description = "Connor Denman is a software engineer with 10+ years of experience turning infrastructure, data, and AI into products customers rely on."
-  copyright = "© 2027 Connor Denman · Denver, CO"
+  copyright = "Connor Denman · Denver, CO"
 
 [menus]
   [[menus.main]]
