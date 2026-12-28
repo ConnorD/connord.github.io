@@ -1,0 +1,38 @@
+{{ define "main" }}
+<div class="wrap">
+  <section class="sub-hero">
+    <p class="eyebrow">{{ .Params.eyebrow }}</p>
+    <h1>{{ .Params.heading }}</h1>
+    <p class="lede">{{ .Params.lede }}</p>
+  </section>
+
+  <section class="contact-grid">
+    <div class="stack">
+      {{ range .Params.cards }}
+      <a class="contact-card" href="{{ .href }}">
+        <span class="label">{{ .label }}</span>
+        <span class="value">{{ .value }}</span>
+        <span class="note">{{ .note }}</span>
+      </a>
+      {{ end }}
+      <div class="contact-card">
+        <span class="label">Elsewhere</span>
+        <span class="note">
+          <a href="https://github.com/ConnorD">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/connor-denman-a65b3615">LinkedIn</a> ·
+          <a href="https://x.com/ConnorDenman">X</a>
+        </span>
+      </div>
+    </div>
+    <aside class="side-card">
+      <h3>{{ .Params.care.heading }}</h3>
+      <ul>
+        {{ range .Params.care.items }}
+        <li>{{ . }}</li>
+        {{ end }}
+      </ul>
+      <p class="side-note">{{ .Params.care.note }}</p>
+    </aside>
+  </section>
+</div>
+{{ end }}

@@ -1,0 +1,72 @@
+{{ define "main" }}
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">{{ .Params.hero.eyebrow }}</p>
+      <h1>{{ .Params.hero.heading }}</h1>
+      <p class="lede">{{ .Params.hero.lede | safeHTML }}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ .Params.hero.primary.url | relURL }}">{{ .Params.hero.primary.label }}</a>
+        <a class="btn btn-ghost" href="{{ .Params.hero.secondary.url | relURL }}">{{ .Params.hero.secondary.label }}</a>
+      </div>
+    </div>
+    <figure class="hero-portrait">
+      <img src="{{ "images/avatar.jpg" | relURL }}" alt="Portrait of Connor Denman" width="360" height="450">
+    </figure>
+  </section>
+
+  <section class="section" id="expertise">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ .Params.expertise.eyebrow }}</p>
+        <h2>{{ .Params.expertise.heading }}</h2>
+      </div>
+    </div>
+    <div class="bento">
+      {{ range .Params.expertise.cards }}
+      <article class="card span-{{ .span }}">
+        <span class="num">{{ .label }}</span>
+        <h3>{{ .heading }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{ end }}
+      <article class="card accent span-4">
+        <span class="num">{{ .Params.expertise.approach.label }}</span>
+        {{ range .Params.expertise.approach.paragraphs }}
+        <p>{{ . }}</p>
+        {{ end }}
+      </article>
+      <article class="card dark span-12">
+        <span class="num">{{ .Params.expertise.hobbies.label }}</span>
+        <h3>{{ .Params.expertise.hobbies.heading }}</h3>
+        <ul>
+          {{ range .Params.expertise.hobbies.items }}
+          <li>{{ . }}</li>
+          {{ end }}
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ .Params.outcomes.eyebrow }}</p>
+        <h2>{{ .Params.outcomes.heading }}</h2>
+      </div>
+      <a class="more" href="{{ "work/" | relURL }}">All work →</a>
+    </div>
+    <div class="work-list">
+      {{ range site.Data.work }}
+      <a class="work-card" href="{{ printf "work/#%s" .id | relURL }}">
+        <div class="meta">{{ .meta }}</div>
+        <div>
+          <h3>{{ .card_title }}</h3>
+          <p>{{ .summary }}</p>
+        </div>
+      </a>
+      {{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

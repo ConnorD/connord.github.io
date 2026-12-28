@@ -1,0 +1,74 @@
+{{ define "main" }}
+<div class="wrap">
+  <section class="sub-hero">
+    <p class="eyebrow">{{ .Params.eyebrow }}</p>
+    <h1>{{ .Params.heading }}</h1>
+    <p class="lede">{{ .Params.lede | safeHTML }}</p>
+  </section>
+
+  <section class="two-col">
+    <div>
+      {{ .Content }}
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="{{ "contact/" | relURL }}">Get in touch</a>
+        <a class="btn btn-ghost" href="{{ "work/" | relURL }}">See my work</a>
+      </div>
+    </div>
+    <aside class="side-card">
+      <h3>{{ .Params.at_a_glance.heading }}</h3>
+      <ul>
+        {{ range .Params.at_a_glance.items }}
+        <li><strong>{{ .label }}:</strong> {{ .text }}</li>
+        {{ end }}
+      </ul>
+    </aside>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ .Params.timeline.eyebrow }}</p>
+        <h2>{{ .Params.timeline.heading }}</h2>
+      </div>
+    </div>
+    <ul class="timeline">
+      {{ range .Params.timeline.items }}
+      <li>
+        <span class="when">{{ .when }}</span>
+        <div>
+          <h3>{{ .title }}</h3>
+          <p>{{ .text }}</p>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{ .Params.principles.eyebrow }}</p>
+        <h2>{{ .Params.principles.heading }}</h2>
+      </div>
+    </div>
+    <div class="bento">
+      {{ range .Params.principles.items }}
+      <article class="card span-4">
+        <span class="num">{{ .num }}</span>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{ end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">{{ .Params.off_clock.eyebrow }}</p>
+    <div class="chips">
+      {{ range .Params.off_clock.items }}
+      <span class="chip">{{ . }}</span>
+      {{ end }}
+    </div>
+  </section>
+</div>
+{{ end }}

@@ -1,0 +1,39 @@
+{{ define "main" }}
+<div class="wrap">
+  <section class="sub-hero">
+    <p class="eyebrow">{{ .Params.eyebrow }}</p>
+    <h1>{{ .Params.heading }}</h1>
+    <p class="lede">{{ .Params.lede }}</p>
+  </section>
+
+  <section class="section section-tight">
+    {{ range site.Data.work }}
+    <article class="case" id="{{ .id }}">
+      <div class="tags">
+        {{ range .tags }}
+        <span class="tag">{{ . }}</span>
+        {{ end }}
+      </div>
+      <h2>{{ .title }}</h2>
+      <dl class="case-grid">
+        <dt>Context</dt>
+        <dd>{{ .context }}</dd>
+        <dt>Problem</dt>
+        <dd>{{ .problem }}</dd>
+        <dt>Approach</dt>
+        <dd>{{ .approach }}</dd>
+        <dt>Outcome</dt>
+        <dd>{{ .outcome }}</dd>
+      </dl>
+    </article>
+    {{ end }}
+  </section>
+
+  <section class="section">
+    <div class="card accent cta">
+      <p class="quote">Want to talk about any of this?</p>
+      <a class="btn btn-primary" href="{{ "contact/" | relURL }}">Get in touch</a>
+    </div>
+  </section>
+</div>
+{{ end }}

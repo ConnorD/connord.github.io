@@ -1,0 +1,93 @@
+- id: robotics
+  meta: "Robotics & AI · AMP Robotics"
+  card_title: "Led the team behind AMP's productized data platform"
+  title: "A productized data platform for recycling"
+  summary: "Led eight engineers building the platform for internal and external customers, helping them extract more value from their recycling streams."
+  tags:
+    - Robotics
+    - AI
+    - Data platform
+  context: "Senior Software Engineer, then Engineering Manager – Cloud at AMP Robotics (2019–2023), a robotics and AI company automating recycling."
+  problem: "Internal and external customers needed a productized data platform that helped them extract more value from their recycling streams."
+  approach: "Led a team of eight software, data, and DevOps engineers building the productized data platform and its data services on GCP (GKE, Cloud Run, Functions); built customer-facing features in Python, Flask, GraphQL, and Angular; refactored the data platform; incubated DevOps and Data Analytics sub-teams."
+  outcome: "A productized data platform that helped internal and external customers extract more value from their recycling streams, with improved mutability and reliability."
+- id: fintech
+  meta: "Fintech · LearnLux"
+  card_title: "Enabled engineering to support a growing business"
+  title: "Enabling engineering to support a growing business"
+  summary: "Built the DevOps, multi-cloud, and AI foundations that let LearnLux onboard new, larger customers quickly and with minimal technical overhead."
+  tags:
+    - Fintech
+    - DevOps
+    - AI product
+  context: "Staff Software Engineer at LearnLux (2024–2026), a financial wellbeing platform serving employers and their employees."
+  problem: "The business was growing, and engineering needed to onboard new, larger customers quickly and with minimal technical overhead. Deployment failures sat around 40%, delivery involved too much toil, and teams were adopting AI coding tools without a shared approach."
+  approach: "Led a company-wide DevOps transformation; standardized CI/CD and developer tooling across 20+ repositories; rolled out Claude Code workflows; architected multi-cloud IaC with Pulumi for hundreds of single-tenant client apps on AWS and GCP; added centralized monitoring, alerting, and drift detection. Shipped the company's first AI product features."
+  outcome: "Engineering could support the growing business, onboarding new, larger customers quickly and with minimal technical overhead. Deployment failure rate fell from 40% to under 10% with all DORA metrics improving, and the company's first AI product features saved certified financial planners hours per day while increasing user engagement."
+- id: biotech
+  meta: "Biotech · Asimov"
+  card_title: "Scaled a genetic design platform"
+  title: "A faster, leaner genetic design platform"
+  summary: "Grew genetic-parts data 4x with 25% better search accuracy and 30% lower cloud cost, plus 10x deployment frequency."
+  tags:
+    - Biotech
+    - Data
+    - Platform
+  context: "Senior Software Engineer, Backend at Asimov (2023–2024), building infrastructure, data pipelines, and APIs for Kernel, its genetic design software."
+  problem: "Grow the genetic parts dataset and improve search without letting cloud costs or ML reliability slide."
+  approach: "Built and tuned data pipelines and APIs; revamped CI/CD; migrated legacy Kubernetes infrastructure supporting ML inference."
+  outcome: "4x dataset volume, 25% higher search accuracy, 30% lower cloud infrastructure cost, 10x deployment frequency, a 50% drop in change failure rate, and 50% better ML inference reliability and scalability."
+- id: ecommerce
+  meta: "Ecommerce & analytics · Northbeam"
+  card_title: "Partner integrations in weeks, not months"
+  title: "Partner integrations in weeks, not months"
+  summary: "Built partner integrations end-to-end (data ingestion through UI/UX) and agentic tools that cut delivery from months to weeks or days. DevOps and DataOps improvements raised platform reliability, cut engineer and on-call toil, and improved quality of life and product quality."
+  tags:
+    - Ecommerce
+    - Analytics
+    - Integrations
+  context: "Senior Software Engineer, Data Systems at Northbeam (2026–present), a growth analytics and measurement platform for ecommerce brands."
+  problem: "Each new partner integration took months of repetitive work, and platform reliability and engineer/on-call toil were hurting quality of life and product quality."
+  approach: "Built partner platform integrations end-to-end, from data ingestion and processing through UI/UX, including Impact.com, LiveIntent, and Amazon Marketing Cloud; built agentic tools, including Claude Code skills, to make integration development go faster; revamped DevOps and DataOps processes and tooling."
+  outcome: "New partner integrations ship in weeks or days instead of months. The DevOps and DataOps revamp improved platform reliability, reduced engineer and on-call toil, raised quality of life, and improved product quality."
+- id: hardware
+  meta: "CAD · 3D printing · Hardware"
+  card_title: "Custom parts for real problems"
+  title: "Custom parts for real problems"
+  summary: "Practical 3D-printed hardware, from a Kinesis Advantage 360 connector to pegboard tool mounts, bike adapters, and drone cases."
+  tags:
+    - CAD
+    - 3D printing
+    - Hardware
+  context: "Off-the-shelf parts rarely fit exactly, especially around specific hardware, tools, and home setups."
+  problem: "A Kinesis Advantage 360 needed a clean connector, workshop tools needed pegboard charging mounts, and bikes and drones needed holders that actually fit."
+  approach: "Measure, model in CAD, prototype-print, iterate on tolerances and materials."
+  outcome: "Functional, durable parts used daily, with design files ready for repeat prints."
+- id: tinkering
+  meta: "Garage · Home · Sim rigs · FPV"
+  card_title: "Cars, bikes, sim rigs, drones, and home maintenance"
+  title: "Cars, bikes, sim rigs, drones, and home maintenance"
+  summary: "Maintenance and mods on cars and bikes, sim-racing and gaming rig builds, FPV drone flying, and home maintenance across HVAC, electrical, plumbing, and landscaping. I do it all to find opportunities to learn and work with my hands."
+  tags:
+    - Garage
+    - Home projects
+    - Sim racing
+    - FPV
+    - Embedded
+  context: "The projects I keep coming back to outside work, from the garage and bench to the house: an outlet for tinkering, learning, and building."
+  problem: "Keep my hands busy, learn new tools, and make things that actually run, usually with a story to tell afterwards."
+  approach: "Maintenance and mods on cars and bikes; sim-racing and gaming rig builds; FPV drone builds and flying; home maintenance across HVAC, electrical, plumbing, and landscaping; embedded experiments including robot cars in Go and Rust and Arduino work in a reproducible devcontainer."
+  outcome: "A steady practice of learning, building, and having fun with hardware and home systems, from garage fixes to flight controllers. I do it all to find opportunities to learn and work with my hands."
+- id: early
+  meta: "Healthcare · Manufacturing"
+  card_title: "Early full-stack and automation wins"
+  title: "Early full-stack and automation wins"
+  summary: "Built a HIPAA-compliant pricing and ordering API for medical equipment, and wrote the sole control software for a servo-driven manufacturing system."
+  tags:
+    - Healthcare
+    - Manufacturing
+    - Early career
+  context: "Health Sqyre (2017–2018), B&B Automation and Manufacturing (2016–2017), and Only Sky (2018)."
+  problem: "Small teams with big surface areas: patient and order software in healthcare, factory automation, and a growing startup."
+  approach: "At Health Sqyre, as sole full-time developer, built a HIPAA-compliant REST API for health insurance pricing and ordering of durable medical equipment, patient-facing ecommerce, and admin portals for order fulfillment and claims. At B&B, wrote the sole desktop application controlling servo motors that wound capacitor film to precise thickness. At Only Sky, hired and managed a team of four engineers."
+  outcome: "Shipped the systems customers and operations relied on, and learned to own a product end to end."

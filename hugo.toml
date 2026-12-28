@@ -1,48 +1,28 @@
-baseURL = 'http://connordenman.com'
+baseURL = 'https://connordenman.com/'
 defaultContentLanguage = 'en'
 languageCode = 'en-us'
 title = "Connor Denman"
-
-theme = "DoIt"
-
-[permalinks]
-    posts = "/posts/:title/"
+disableKinds = ["taxonomy", "term", "RSS"]
+enableRobotsTXT = true
 
 [params]
-    bio = "Software Engineer specializing in Cloud, Backend, Data, and DevOps."
-    description = "My Blog"
+  description = "Connor Denman is a software engineer with 10+ years of experience turning infrastructure, data, and AI into products customers rely on."
+  copyright = "© 2027 Connor Denman · Denver, CO"
 
-    showPowerBy = false
-    copyright = "Copyright © 2025 Connor Denman"
-
-    [params.author]
-        name = "Connor Denman"
-        link = "https://connordenman.com"
-
-    [params.footer]
-        hugo = false  # Hide "Powered by Hugo & DoIt" text
-
-    [params.social]
-        github = "ConnorD"
-        twitter = "ConnorDenman"
-        linkedin = "connor-denman-a65b3615"
-
-# Home page config
-[params.home]
-    [params.home.profile]
-        enable = true
-        avatarURL = "/images/avatar.jpg"
-        title = "Connor Denman"
-        subtitle = ""
-        typeit = false
-        social = true
-    
-    [params.home.posts]
-        enable = false  # Disable posts list on homepage
-
-[analytics]
-  enable = true
-  
-  [analytics.google]
-    id = "G-B866GPED23"
-    anonymizeIP = true
+[menus]
+  [[menus.main]]
+    name = "About"
+    url = "/about/"
+    weight = 10
+  [[menus.main]]
+    name = "Expertise"
+    url = "/#expertise"
+    weight = 20
+  [[menus.main]]
+    name = "Work"
+    url = "/work/"
+    weight = 30
+  [[menus.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 40
