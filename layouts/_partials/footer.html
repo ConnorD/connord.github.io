@@ -1,13 +1,20 @@
 <footer class="site">
   <div class="wrap">
     <div class="foot">
-      <span>{{ site.Params.copyright }}</span>
+      <span>© <span id="copyright-year">{{ now.Year }}</span> {{ site.Params.copyright }}</span>
       <span>
         <a href="https://github.com/ConnorD">GitHub</a> ·
         <a href="https://www.linkedin.com/in/connor-denman-a65b3615">LinkedIn</a> ·
         <a href="https://x.com/ConnorDenman">X</a> ·
-        <a href="mailto:hello@connordenman.com">hello@connordenman.com</a>
+        <a href="mailto:connor.denman@gmail.com">connor.denman@gmail.com</a>
       </span>
     </div>
   </div>
 </footer>
+<script>
+  (() => {
+    const year = new Date().getFullYear();
+    const el = document.getElementById("copyright-year");
+    if (el && year) el.textContent = year;
+  })();
+</script>
